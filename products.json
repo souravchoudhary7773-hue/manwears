@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "sys": { "id": "1" },
+      "fields": {
+        "title": "URBANBOX",
+        "price": 91,
+        "image": { "fields": { "file": { "url": "images\\product-1.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "2" },
+      "fields": {
+        "title": "Elecant",
+        "price": 80.99,
+        "image": { "fields": { "file": { "url": "images\\product-2.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "3" },
+      "fields": {
+        "title": "AADI",
+        "price": 71.99,
+        "image": { "fields": { "file": { "url": "./images/product-3.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "4" },
+      "fields": {
+        "title": "SAUCONY",
+        "price": 62.99,
+        "image": { "fields": { "file": { "url": "./images/product-4.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "5" },
+      "fields": {
+        "title": "G/FORE",
+        "price": 68.99,
+        "image": { "fields": { "file": { "url": "./images/product-5.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "6" },
+      "fields": {
+        "title": "Dnine",
+        "price": 53.99,
+        "image": { "fields": { "file": { "url": "./images/product-6.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "7" },
+      "fields": {
+        "title": "Mikaasa",
+        "price": 54.99,
+        "image": { "fields": { "file": { "url": "./images/product-7.jpg" } } }
+      }
+    },
+    {
+      "sys": { "id": "8" },
+      "fields": {
+        "title": "ADIDAS ORIGINALS",
+        "price": 44.99,
+        "image": { "fields": { "file": { "url": "./images/product-8.jpg" } } }
+      }
+    },
+    {
+      "sys": {
+        "id": "9"
+      },
+      "fields": {
+        "title": "Asics ",
+        "price": 38.99,
+        "image": {
+          "fields": {
+            "file": {
+              "url": "./images/product-9.jpg"
+            }
+          }
+        }
+      }
+    },
+    {
+      "sys": {
+        "id": "10"
+      },
+      "fields": {
+        "title": "PUMA ",
+        "price": 37.99,
+        "image": {
+          "fields": {
+            "file": {
+              "url": "./images/product-10.jpg"
+            }
+          }
+        }
+      }
+    },
+    {
+      "sys": {
+        "id": "11"
+      },
+      "fields": {
+        "title": "BROOKS",
+        "price": 28.99,
+        "image": {
+          "fields": {
+            "file": {
+              "url": "./images/product-11.jpg"
+            }
+          }
+        }
+      }
+    },
+    {
+      "sys": {
+        "id": "12"
+      },
+      "fields": {
+        "title": "Hoka",
+        "price": 48.99,
+        "image": {
+          "fields": {
+            "file": {
+              "url": "./images/product-12.jpg"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

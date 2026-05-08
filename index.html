@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Manwears</title>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css"
+        crossorigin="anonymous">
+    <!-- css -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- nav bar -->
+    <nav class="navbar">
+        <div class="navbar-center">
+            <span class="nav-icon">
+                <i class="fas fa-bars"></i>
+            </span>
+
+            <div class="contectus">
+                <a href="contactus.html" style="text-decoration: none; color:#043f3f;">Contact us</a>
+            </div>
+            <div>
+                <a href="about.html" style="text-decoration: none; color:#043f3f;">About us</a>
+            </div>
+
+            <div id="userBox" style="display:flex;align-items:center;gap:10px;">
+                <a id="loginLink" href="login.html" style="text-decoration:none;color:#043f3f;">Login</a>
+                <a id="registerLink" href="register.html" style="text-decoration:none;color:#043f3f;">Register</a>
+                <span id="username" style="display:none;color:#043f3f;font-weight:600;"></span>
+                <button id="logoutBtn" style="display:none;background:none;border:none;color:#c0392b;cursor:pointer;">Logout</button>
+            </div>
+
+            <div class="cart-btn">
+                <span class="nav-icon">
+                    <i class="fas fa-cart-plus"></i>
+                </span>
+                <div class="cart-items">0</div>
+            </div>
+        </div>
+    </nav>
+    <!-- end of navbar -->
+    <!-- poster-->
+    <header class="hero">
+        <div class="banner">
+            <h1 class="banner-title">MANWEARS</h1>
+            <button class="banner-btn" id="shopNow">Shop now</button>
+        </div>
+    </header>
+    <!-- end of poster-->
+    <!-- products -->
+    <section class="products">
+        <div class="section-title">
+            <h2>Take a look</h2>
+        </div>
+        <div class="products-center">
+
+        </div>
+    </section>
+    <!-- end of products -->
+    <!-- cart -->
+    <div class="cart-overlay">
+        <div class="cart">
+            <span class="close-cart">
+                <i class="fas fa-window-close"></i>
+            </span>
+            <h2>Your cart</h2>
+            <div class="cart-content">
+            </div>
+            <div class="cart-footer">
+                <h3>your total: $ <span class="cart-total">0</span></h3>
+                <button class="clear-cart banner-btn">clear cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- end of cart-->
+    <!-- java script -->
+    <script src="app.js"></script>
+
+</body>
+</html>
